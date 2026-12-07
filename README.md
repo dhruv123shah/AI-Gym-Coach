@@ -53,8 +53,8 @@ app/
     tracking/             Syncs live metrics, saves completed sets
     persistence/          SQLite storage for users and workouts
   requirements.txt        Python packages
-  packages.txt            Linux packages for Streamlit Community Cloud
 LandingPage/              Static landing page (HTML/CSS)
+packages.txt              Linux packages for Streamlit Community Cloud (must be at the repo root)
 ```
 
 ## Deploying (Streamlit Community Cloud)
