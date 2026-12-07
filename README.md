@@ -1,0 +1,70 @@
+# AI Gym Coach
+
+A real-time AI personal trainer that runs in your browser. It watches you exercise
+through your webcam, counts your reps, checks your form, and gives spoken coaching
+cues powered by an AI model.
+
+## Features
+
+- **Pose detection** with Google MediaPipe (33 body landmarks, in real time)
+- **Rep counting and form checks** for 5 exercises: squats, push-ups, biceps curls,
+  shoulder press, and lunges
+- **Live metrics**: joint angles, depth, body alignment, balance, swing detection
+- **AI voice coach**: short spoken cues for form problems, finished sets, and
+  workout start/end (Groq LLM + Google Text-to-Speech)
+- **Workout plans and history**: choose sets and reps; completed sets are saved per user
+- **Landing page** (`LandingPage/`): a static showcase page for the project
+
+## Tech stack
+
+Python · Streamlit · streamlit-webrtc · MediaPipe · OpenCV · Groq API · gTTS · SQLite · pandas
+
+## Quick start (Windows)
+
+1. Double-click **`install.bat`**. It installs Python 3.11 if needed (MediaPipe
+   doesn't support newer Python versions), installs all packages, and creates a
+   `.env` file. Paste your free Groq API key (https://console.groq.com) after
+   `GROQ_API_KEY=` and save.
+2. Double-click **`run.bat`**. The app opens at http://localhost:8502. Allow
+   camera access when the browser asks.
+
+## Manual setup
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r "Main App/requirements.txt"
+cp .env.example .env               # then add your GROQ_API_KEY
+cd "Main App"
+streamlit run main.py
+```
+
+## Project structure
+
+```
+Main App/
+  main.py                 Streamlit app (sidebar plan, live video, history)
+  core/                   Base exercise class (angle maths)
+  detectors/              One rep/form detector per exercise
+  ml_models/              MediaPipe pose landmarker model
+  services/
+    coaching/             Groq LLM coach, text-to-speech, voice pipeline
+    vision/               Webcam frame processor (pose + overlays)
+    tracking/             Syncs live metrics, saves completed sets
+    persistence/          SQLite storage for users and workouts
+  requirements.txt        Python packages
+  packages.txt            Linux packages for Streamlit Community Cloud
+LandingPage/              Static landing page (HTML/CSS)
+```
+
+## Deploying (Streamlit Community Cloud)
+
+Main file path: `Main App/main.py`. Add `GROQ_API_KEY` under the app's Secrets and
+choose Python 3.11 in Advanced settings.
+
+## Notes
+
+- The voice coach is optional: without a Groq key, pose tracking and rep counting
+  still work.
+- Sign-in is by username only and history is stored in a local SQLite file, so
+  this is a demo setup rather than a secure multi-user service.

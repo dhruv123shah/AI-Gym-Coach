@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+Main App/.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local database
+Main App/data.db
+
+# Logs
+*.log
+install_log.txt
+
+# Original tutorial notes and paid font files (not needed to run the app)
+Main App/tutorial-info/
+Main App/static/AdobeClean.otf
+LandingPage/fonts/Averta.woff2

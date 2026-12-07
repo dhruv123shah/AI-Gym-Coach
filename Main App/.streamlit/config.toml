@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#F5A623"
+backgroundColor = "#0A0D14"
+secondaryBackgroundColor = "#181D2A"
+textColor = "#E8E8E8"
+font = "sans serif"
+
+[client]
+# Hides the developer "Deploy" button and menu
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
