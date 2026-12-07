@@ -61,7 +61,7 @@ echo [1/4] Python 3.11 environment ready.
 REM ---------- 2. Packages ----------
 echo [2/4] Installing packages (this is the slow part)...
 "%PY%" -m pip install --upgrade pip >> "%LOG%" 2>&1
-"%PY%" -m pip install -r "Main App\requirements.txt"
+"%PY%" -m pip install -r app\requirements.txt
 if errorlevel 1 (
     echo  ERROR: Package install failed. See the messages above.
     echo  ERROR: pip install failed >> "%LOG%"

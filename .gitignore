@@ -9,20 +9,20 @@ venv/
 # Secrets
 .env
 .streamlit/secrets.toml
-Main App/.streamlit/secrets.toml
+app/.streamlit/secrets.toml
 
 # OS files
 .DS_Store
 Thumbs.db
 
 # Local database
-Main App/data.db
+app/data.db
 
 # Logs
 *.log
 install_log.txt
 
 # Original tutorial notes and paid font files (not needed to run the app)
-Main App/tutorial-info/
-Main App/static/AdobeClean.otf
+app/tutorial-info/
+app/static/AdobeClean.otf
 LandingPage/fonts/Averta.woff2

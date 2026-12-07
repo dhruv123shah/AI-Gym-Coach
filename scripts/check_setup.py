@@ -20,7 +20,7 @@ for name in ["streamlit", "streamlit_webrtc", "mediapipe", "cv2", "pandas", "num
 try:
     from mediapipe.tasks import python as mp_python
     from mediapipe.tasks.python import vision
-    model = ROOT / "Main App" / "ml_models" / "pose_landmarker_full.task"
+    model = ROOT / "app" / "ml_models" / "pose_landmarker_full.task"
     opts = vision.PoseLandmarkerOptions(base_options=mp_python.BaseOptions(model_asset_path=str(model)))
     vision.PoseLandmarker.create_from_options(opts).close()
     print("[OK]   pose detection model loads")

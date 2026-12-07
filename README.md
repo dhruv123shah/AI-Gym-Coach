@@ -33,16 +33,16 @@ Python · Streamlit · streamlit-webrtc · MediaPipe · OpenCV · Groq API · gT
 ```bash
 python3.11 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r "Main App/requirements.txt"
+pip install -r app/requirements.txt
 cp .env.example .env               # then add your GROQ_API_KEY
-cd "Main App"
+cd app
 streamlit run main.py
 ```
 
 ## Project structure
 
 ```
-Main App/
+app/
   main.py                 Streamlit app (sidebar plan, live video, history)
   core/                   Base exercise class (angle maths)
   detectors/              One rep/form detector per exercise
@@ -59,7 +59,7 @@ LandingPage/              Static landing page (HTML/CSS)
 
 ## Deploying (Streamlit Community Cloud)
 
-Main file path: `Main App/main.py`. Choose Python 3.11 in Advanced settings and add
+Main file path: `app/main.py`. Choose Python 3.11 in Advanced settings and add
 these Secrets:
 
 ```toml
