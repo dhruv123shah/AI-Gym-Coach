@@ -229,7 +229,8 @@ def main():
             key="exercise-analysis",
             mode=WebRtcMode.SENDRECV,
             video_processor_factory=VideoProcessorClass,
-            rtc_configuration={"iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]},
+            # No rtc_configuration: streamlit-webrtc picks connection servers itself -
+            # a TURN relay via HF_TOKEN (or Twilio) when set, otherwise Google's STUN server.
             media_stream_constraints={
                 "video": True,
                 "audio": False

@@ -59,8 +59,15 @@ LandingPage/              Static landing page (HTML/CSS)
 
 ## Deploying (Streamlit Community Cloud)
 
-Main file path: `Main App/main.py`. Add `GROQ_API_KEY` under the app's Secrets and
-choose Python 3.11 in Advanced settings.
+Main file path: `Main App/main.py`. Choose Python 3.11 in Advanced settings and add
+these Secrets:
+
+```toml
+GROQ_API_KEY = "gsk_..."
+HF_TOKEN = "hf_..."   # free Hugging Face read token - lets the webcam stream connect through a TURN relay
+```
+
+Without `HF_TOKEN` the live video may fail to connect on many networks once deployed.
 
 ## Notes
 
