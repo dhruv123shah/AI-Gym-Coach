@@ -1,5 +1,9 @@
 # AI Gym Coach
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_the_app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://dhruv-ai-gym-coach.streamlit.app/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white) ![Groq LLM](https://img.shields.io/badge/Groq_LLM-F54703?style=flat-square)
+
 A real-time AI personal trainer that runs in your browser. It watches you exercise
 through your webcam, counts your reps, checks your form, and gives spoken coaching
 cues powered by an AI model.
