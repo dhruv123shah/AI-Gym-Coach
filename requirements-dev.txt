@@ -1,0 +1,2 @@
+# The detector tests only need pytest (no camera, MediaPipe or OpenCV).
+pytest==8.4.2
